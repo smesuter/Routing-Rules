@@ -53,6 +53,7 @@ DOMAIN-SUFFIX, githubcopilot.com
 
 # Google Gemini
 DOMAIN, ai.google.dev
+DOMAIN-SUFFIX, ai.studio
 DOMAIN, aida.googleapis.com
 DOMAIN, aistudio.google.com
 DOMAIN, alkalicore-pa.clients6.google.com
@@ -61,7 +62,7 @@ DOMAIN, bard.google.com
 DOMAIN, deepmind.com
 DOMAIN, deepmind.google
 DOMAIN, geller-pa.googleapis.com
-DOMAIN, gemini.google.com
+DOMAIN-SUFFIX, gemini.google
 DOMAIN, generativeai.google
 DOMAIN, generativelanguage.googleapis.com
 DOMAIN, makersuite.google.com
@@ -70,7 +71,10 @@ DOMAIN, proactivebackend-pa.googleapis.com
 # Anthropic Claude
 DOMAIN-SUFFIX, anthropic.com
 DOMAIN-SUFFIX, claude.ai
+DOMAIN-SUFFIX, claude.app
 DOMAIN-SUFFIX, claude.com
+DOMAIN-SUFFIX, claude.new
+DOMAIN-SUFFIX, claude.site
 DOMAIN-SUFFIX, clau.de
 DOMAIN-SUFFIX, claudeusercontent.com
 IP-CIDR, 160.79.104.0/23, no-resolve
@@ -107,6 +111,8 @@ DOMAIN-SUFFIX, mistral.ai
 DOMAIN, api.x.ai
 DOMAIN, grok.x.com
 DOMAIN-SUFFIX, grokusercontent.com
+DOMAIN-SUFFIX, grokbot.com
+DOMAIN-SUFFIX, grokipedia.com
 DOMAIN-SUFFIX, x.ai
 DOMAIN-SUFFIX, grok.com
 
