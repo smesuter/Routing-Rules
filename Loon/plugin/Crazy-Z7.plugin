@@ -76,4 +76,4 @@
 ^https:\/\/user\.yun\.139\.com\/user\/version\/check - reject
 
 [Mitm]
-hostname = 
+hostname = *.i4.cn, 103.91.210.141:2515, acs.m.taobao.com, adm.10jqka.com.cn, adx-cn.anythinktech.com, api-v3.speedtest.cn, api.caiyunapp.com, api.cloud.189.cn, api.kkmh.com, api.m.jd.com, api.tipsoon.com, api.u51.com, api.vistopia.com.cn, api.yonghuivip.com, app-gw.csdn.net, app.dewu.com, app.zhuanzhuan.com, appconf.mail.163.com, apps.api.ke.com, appwk.baidu.com, b2baifanfan.baidu.com, cdn.kuaidi100.com, client.app.coc.10086.cn, creditcardapp.bankcomm.cn, d.image.i4.cn, gw.aihuishou.com, i.ys7.com, iobs.pingan.com.cn, ipv6.zyh365.com, js-ad.ayximgs.com.ad-universe-cdn.hzhcbkj.cn, kad.gotokeep.com, list-app-m.i4.cn, m.creditcard.ecitic.com, m5.amap.com, mapiv5.caixin.com, mlol.qt.qq.com, ms.jr.jd.com, open.e.kuaishou.com, p.kuaidi100.com, pzoap.moedot.net, qde.qunar.com, rtbapi.douyucdn.cn, sdk.alibaba.com.ailbaba.me, sdk.pairmb.com, syh.zybang.com, top-widgets-api.xiaozujian.com, user.yun.139.com, y.gtimg.cn
