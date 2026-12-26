@@ -76,4 +76,4 @@
 ^https:\/\/user\.yun\.139\.com\/user\/version\/check - reject
 
 [Mitm]
-hostname = *, 103, acs, ad, adapi, adm, adproxy, adse, adx, adx-cn, ap, api, api-access, api-v3, api.zhihu.com, api3, app, app-gw, appconf, apps, appwk, az(, b2baifanfan, cdn, client.app, creditcardapp, d, gw, i, image, iobs, ipv6, js-ad, kad, kjp, list-app-m, m, m5.amap.com, magev, mapiv5, mlol, mob, ms, open, p, pipi, pzoap, qde, rtbapi, sdk, setting, syh, top-widgets-api, user, y
+hostname = 
