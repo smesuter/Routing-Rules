@@ -1,9 +1,9 @@
 #!name=AI分流合集
 #!desc=海外 AI 服务分流规则：Manus / Cue / ChatGPT / Claude / Gemini 等走代理
 #!author=smesuter (based on fmz200/wool_scripts)
-#!homepage=https://github.com/smesuter/quantumult-x-rules
-#!raw-url=https://raw.githubusercontent.com/smesuter/quantumult-x-rules/main/Loon/rule/AI.list
-#!date=2026-10-18 12:30:00
+#!homepage=https://github.com/smesuter/Routing-Rules
+#!raw-url=https://raw.githubusercontent.com/smesuter/Routing-Rules/main/Loon/rule/AI.list
+#!date=2026-12-27 09:55:00
 #############################################
 
 # OpenAI ChatGPT
@@ -193,3 +193,71 @@ DOMAIN, quicksight.us-east-2.amazonaws.com
 DOMAIN, quicksight.us-gov-east-1.amazonaws.com
 DOMAIN, quicksight.us-gov-west-1.amazonaws.com
 DOMAIN, quicksight.us-west-2.amazonaws.com
+
+# 上游 fmz200/wool_scripts AI.list 2026-11-28 合并新增
+DOMAIN, openai-api.arkoselabs.com
+DOMAIN, openaiassets.blob.core.windows.net
+DOMAIN, openaicom.imgix.net
+DOMAIN-SUFFIX, oaistatsig.com
+DOMAIN-SUFFIX, openai.org
+DOMAIN, copilot-telemetry-service.githubusercontent.com
+DOMAIN, copilot-telemetry.githubusercontent.com
+DOMAIN, copilot-workspace.githubnext.com
+DOMAIN, copilotprodattachments.blob.core.windows.net
+DOMAIN, production-copilot-host-westus.webpubsub.azure.com
+DOMAIN-SUFFIX, copilot.cloud.microsoft
+DOMAIN-SUFFIX, copilot-stg.com
+DOMAIN, aicode.googleapis.com
+DOMAIN, aisandbox-pa.googleapis.com
+DOMAIN, webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN, antigravity-pa.googleapis.com
+DOMAIN, antigravity.googleapis.com
+DOMAIN, appsgenaiserver-pa.clients6.google.com
+DOMAIN, appsgenaiserver-pa.googleapis.com
+DOMAIN, cloudaicompanion.googleapis.com
+DOMAIN, cloudcode-pa.googleapis.com
+DOMAIN, daily-cloudcode-pa.googleapis.com
+DOMAIN, gemini.google.com
+DOMAIN, geminiweb-pa.clients6.google.com
+DOMAIN, jules.google.com
+DOMAIN, notebooklm-pa.googleapis.com
+DOMAIN, notebooklm.googleapis.com
+DOMAIN, notebooklm.google.com
+DOMAIN, robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX, antigravity.google
+DOMAIN-SUFFIX, antigravity-unleash.goog
+DOMAIN-SUFFIX, notebooklm.google
+DOMAIN-SUFFIX, jules.google
+DOMAIN-SUFFIX, labs.google
+DOMAIN-SUFFIX, flow.google
+DOMAIN-SUFFIX, opal.google
+DOMAIN-SUFFIX, gemma.ai
+DOMAIN-SUFFIX, stitch.withgoogle.com
+DOMAIN, anthropic.auth0.com
+DOMAIN, anthropic-com.ghost.io
+DOMAIN, servd-anthropic-website.b-cdn.net
+DOMAIN, anthropic.com.cdn.cloudflare.net
+DOMAIN-SUFFIX, anthropic.team
+DOMAIN-SUFFIX, claude.dev
+DOMAIN-SUFFIX, claudemcpclient.com
+DOMAIN-SUFFIX, claudemcpcontent.com
+DOMAIN-SUFFIX, claudepages.dev
+DOMAIN-SUFFIX, ant.dev
+DOMAIN-SUFFIX, antspace.dev
+IP-CIDR, 160.79.104.0/21, no-resolve
+IP-CIDR6, 2607:6bc0::/32, no-resolve
+DOMAIN, hatch.ecto1.ai
+DOMAIN, node.hatch.one
+DOMAIN, genai-hatch-realtime.facebook.com
+DOMAIN, meta-ai-realtime.facebook.com
+DOMAIN, ar-genai.graph.meta.com
+DOMAIN-SUFFIX, customer.prod.willow606.com
+DOMAIN, pplx-res.cloudinary.com
+DOMAIN, ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN-SUFFIX, grok.x.com
+DOMAIN-SUFFIX, grokcli.io
+DOMAIN-SUFFIX, poecdn.net
+DOMAIN-SUFFIX, huggingface.co
+DOMAIN-SUFFIX, hf.co
+DOMAIN-SUFFIX, hf.space
+DOMAIN-SUFFIX, cerebras.ai
